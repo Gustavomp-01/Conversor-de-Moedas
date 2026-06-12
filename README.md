@@ -1,17 +1,82 @@
-# Conversor-de-Moedas
-# React + Vite
+# 💰 Conversor de Moedas — Chiconversor
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Um conversor de moedas desenvolvido em **React + Vite**, que consome uma API de cotações em tempo real para converter valores entre diferentes moedas do mundo.
 
-Currently, two official plugins are available:
+🔗 **Acesse o projeto online:** [conversor-de-moedas-gold-ten.vercel.app](https://conversor-de-moedas-gold-ten.vercel.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 📋 Sobre o projeto
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Este projeto foi desenvolvido como exercício de aprendizado em React, com foco em:
 
-## Expanding the ESLint configuration
+- Consumo de APIs externas com `fetch`
+- Gerenciamento de estado com os hooks `useState` e `useEffect`
+- Renderização dinâmica de listas (`.map()`)
+- Formatação de valores monetários no padrão brasileiro
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+O usuário digita um valor, escolhe a moeda de origem e a de destino, e o sistema retorna o valor convertido com base nas cotações atuais.
+
+---
+
+## 🚀 Tecnologias utilizadas
+
+- **React** — biblioteca para construção da interface
+- **Vite** — ferramenta de build e ambiente de desenvolvimento
+- **JavaScript (ES6+)**
+- **CSS** — estilização da interface
+- **[react-currency-input-field](https://www.npmjs.com/package/react-currency-input-field)** — máscara de formatação monetária no input
+- **[fawazahmed0/currency-api](https://github.com/fawazahmed0/exchange-api)** — API gratuita de cotações via jsDelivr
+
+---
+
+## ⚙️ Funcionalidades
+
+- ✅ Input com máscara de moeda (formato brasileiro)
+- ✅ Seleção dinâmica de moedas (lista carregada direto da API)
+- ✅ Conversão entre quaisquer moedas disponíveis
+- ✅ Resultado formatado com separador de milhar e casas decimais
+
+---
+
+## 💻 Como rodar localmente
+
+Clone o repositório e instale as dependências:
+
+```bash
+# Clonar o projeto
+git clone https://github.com/Gustavomp-01/Conversor-de-Moedas.git
+
+# Entrar na pasta
+cd Conversor-de-Moedas
+
+# Instalar as dependências
+npm install
+
+# Rodar o projeto em modo de desenvolvimento
+npm run dev
+```
+
+O projeto ficará disponível em `http://localhost:5173`.
+
+---
+
+## 🌐 API utilizada
+
+As cotações são obtidas a partir da **fawazahmed0/currency-api**, gratuita e sem necessidade de chave de acesso:
+
+```
+https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies.json
+```
+
+---
+
+## 📦 Deploy
+
+O deploy foi feito na **[Vercel](https://vercel.com/)**, com publicação automática a cada novo `push` na branch `main`.
+
+---
+
+## 👤 Autor
+
+Desenvolvido por **Gustavo** 🚀

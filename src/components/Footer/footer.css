@@ -1,0 +1,11 @@
+footer{
+    background-color:#232323;
+    color: #a8a8a8;
+    padding: 2rem 2rem;
+    height: 4rem;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
